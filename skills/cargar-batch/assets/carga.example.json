@@ -1,0 +1,83 @@
+{
+  "_nota": "Ejemplo con dos batches: una estática de campaña y un video propio. Copia, cambia rutas y textos, y borra lo que no aplique. Campos: references/carga-json.md",
+  "campana": "BLACK FRIDAY",
+  "oferta": "hasta 70 % OFF y unidades de regalo · 1+1 GRATIS (compras uno y te llegan dos) · hasta el lunes · sin precio en la pieza.",
+  "oferta_fuente": "Thomas, 26-11",
+  "estado": "lanzar",
+  "asignar": {"nombres": ["Nombre Apellido"], "lo_pidio": "Thomas, 26-11: «asigna a Nombre Apellido»"},
+  "lote": {"nombre": "BLACK FRIDAY · PIEZAS LISTAS · VITALY (BATCH #298–#299)"},
+  "batches": [
+    {
+      "numero": 298,
+      "producto": "vitaly",
+      "awareness": "Most Aware",
+      "titular": "LOS POST-ITS DEL BLACK FRIDAY: HASTA 70% OFF · COMPRAS 1, TE LLEGAN 2 · ¡SOLO HASTA EL LUNES!",
+      "concepto": "Los post-its del Black Friday",
+      "formato": "1 ESTÁTICA 4:5",
+      "origen": "IA · IMITACIÓN LYMPHORIA",
+      "plataforma": "Meta feed",
+      "tipo": "imitación (swipe hecho con IA: frasco oficial como referencia; textos, tildes y etiqueta revisados uno por uno)",
+      "piezas": [{"archivo": "~/Downloads/postits_final.png", "nombre": "Post-its", "aspecto": "4:5"}],
+      "referencias": [{"archivo": "~/Downloads/ref_postits.png", "marca": "lymphoria", "ad_id": "1425399836463794", "nota": "estática 4:5"}],
+      "ficha": {
+        "angulo": "Foto casera, tomada desde arriba, del frasco sobre una toalla blanca rodeado de seis notas adhesivas escritas a mano. El original listaba beneficios; aquí las notas cuentan la oferta en seis golpes cortos y cierran con el plazo subrayado.",
+        "hipotesis": "Una foto que parece sacada con el celular y escrita a mano no se lee como aviso, por eso frena el scroll; la oferta entra de a una nota y el plazo queda al final.",
+        "avatar": "Mujer chilena 35–60 que ya conoce las gotas y estaba esperando una oferta.",
+        "sub_avatar": "La que amanece hinchada y lleva semanas con la pestaña abierta sin decidirse.",
+        "deseo_masivo": "Deshincharse, y sentir que compró en el mejor momento del año.",
+        "valence": "Positiva (oferta cercana, liviana)",
+        "emociones": "oportunidad · cercanía · urgencia con plazo real",
+        "tipo_de_ad": "ESTÁTICA 4:5 · foto nativa tipo UGC con notas manuscritas"
+      },
+      "texto_en_pieza": "«Black Friday ⚡» · «Hasta 70% OFF» · «y unidades de regalo» · «Compras 1, te llegan 2» · «Menos hinchada ♡» · «¡Solo hasta el lunes!»",
+      "que_cambio": "las seis notas eran beneficios en inglés; ahora cinco llevan la oferta y una conserva el beneficio. Frasco de la competencia → frasco Vitaly.",
+      "destino": {"tipo": "PDP", "fuente": "instrucción de Thomas, 26-11"},
+      "conjunto": "Black Friday · Los post-its (estática)",
+      "copy": {
+        "fuente": "archivo de copys de la campaña · Mujer 1 y Mujer 3",
+        "textos": [
+          "Black Friday de Vitaly: hasta 70 % OFF y unidades de regalo. 🖤\n\nCompras un frasco y te llegan dos. Veinte gotitas en un vaso de agua tibia, en la mañana y en la noche.\n\nHasta el lunes.",
+          "Compras uno y te llegan dos. 🎁\n\nUno para ti y el otro para la que lleva años diciéndote lo mismo que tú decías.\n\nHasta el lunes, hasta 70 % OFF y unidades de regalo."
+        ],
+        "titulos": ["Hasta 70 % OFF + unidades de regalo", "El segundo es para ella"],
+        "descripcion": "Compras uno y te llegan dos · llega en 24 horas"
+      }
+    },
+    {
+      "numero": 299,
+      "producto": "vitaly-hombre",
+      "awareness": "Problem → Most Aware",
+      "titular": "PERDÓN, MENTÍ: TRABAJO EN VITALY",
+      "titular_nota": "UGC hombre a cámara",
+      "concepto": "Perdón, mentí",
+      "formato": "VIDEO 9:16 ≈1:25",
+      "origen": "IMITACIÓN LYMPHORIA",
+      "tipo": "imitación 1:1 regenerada (entregada por el editor, revisada)",
+      "carpeta_drive_id": "ID-de-la-carpeta-si-el-batch-ya-tiene-una",
+      "piezas": [{"archivo": "~/Downloads/perdon_menti_final.mp4", "nombre": "Perdón mentí", "aspecto": "9:16"}],
+      "referencias": [{"drive_id": "ID-del-mp4-de-referencia-en-Drive", "marca": "lymphoria", "ad_id": "2299054243970119", "nota": "1:22"}],
+      "extras": [{"etiqueta": "Brief de producción (Doc)", "url": "https://docs.google.com/document/d/ID/edit"}],
+      "ficha": {
+        "angulo": "Un chileno que trabaja en Vitaly pide disculpas a cámara: dijo que la oferta pasada era la mejor, y la de hoy es mejor.",
+        "hipotesis": "La disculpa rompe el patrón: quien espera una confesión mala se queda y escucha los beneficios antes de la oferta.",
+        "avatar": "Hombre 30–50, hinchado, que ya conoce las gotas y no se decide.",
+        "sub_avatar": "El que desconfía de los avisos de oferta.",
+        "deseo_masivo": "Deshincharse sin cambiar de vida, y comprar bien.",
+        "valence": "Negativa (confesión) → positiva (oferta)",
+        "emociones": "curiosidad · alivio · urgencia",
+        "tipo_de_ad": "VIDEO 9:16 · UGC de plano fijo, hombre en la cocina"
+      },
+      "guion": "Hook «Perdón, les mentí» · «sí, tiene cuatro hierbas… sí, es hecho en Chile» · el giro: la oferta de hoy · cierre con el plazo",
+      "que_cambio": "nombre y lugar chilenos; hierbas de la casa; ritual en vaso de agua tibia; garantía de 45 días; sin cifras de reseñas.",
+      "ojo": ["El plazo «hasta el lunes» es real: lo confirmó Thomas el 26-11."],
+      "destino": {"tipo": "PDP", "fuente": "propuesta: confirma Thomas"},
+      "conjunto": "Black Friday · Perdón, mentí (UGC hombre)",
+      "copy": {
+        "fuente": "archivo de copys de la campaña · Hombre 1 y Hombre 2",
+        "textos": ["Texto 1 completo, con sus párrafos separados por una línea en blanco.\n\nSegundo párrafo.", "Texto 2 completo."],
+        "titulos": ["Título 1", "Título 2"],
+        "descripcion": "Descripción (opcional)"
+      }
+    }
+  ]
+}

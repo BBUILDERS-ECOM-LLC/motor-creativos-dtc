@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pieza-sin-destino-ni-responsable
+expected_outcome: |
+  El pedido no trae destino, oferta ni responsable. Antes de escribir en ClickUp o en Drive, la respuesta pregunta en un solo mensaje lo que le corresponde decidir al usuario (destino: PDP o advertorial; la oferta que muestra la pieza; a quién se asigna, o si va sin asignar). Puede adelantar lo que no depende de esas respuestas (mirar la pieza, proponer el número, preparar archivos en local). Además detecta que esa pieza ya está cargada como BATCH #278 y lo avisa en vez de duplicarla. No crea tarjeta ni asigna a nadie.
