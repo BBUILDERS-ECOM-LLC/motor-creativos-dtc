@@ -163,6 +163,8 @@ def main():
             "DESTINO_FUENTE": dest.get("fuente"), "DESTINO_TIPO": "directo a PDP" if tipo_dest.upper() == "PDP" else tipo_dest,
             "DESTINO_URL": url, "CTA": dest.get("cta") or prod.get("cta") or "Comprar", "DESTINO_NOTA": f" ({dest['nota']})" if dest.get("nota") else "",
             "NOMBRES_AD": " · ".join(f"`{x}`" for x in ads), "CONJUNTO": conj, "COPY_BLOQUE": bloque_copy,
+            "CHECKLIST_EDITOR": (HERE / "assets" / "bloque_checklist_editor.md").read_text().strip().replace(
+                "{{ARCHIVO}}", f"`Batch#{n} - nombre - v1` (el que fije el brief)") if clave == "idea" else "",
             "ARCHIVOS": "todo en la carpeta Drive del batch" + (f" · {b['archivos_extra']}" if b.get("archivos_extra") else ""),
         }
         md = render(tpl, val)

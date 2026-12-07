@@ -16,3 +16,5 @@ Si en el mismo pedido también quiere el brief ("vamos a hacer batches: …"), n
 ## Para que `/brief-batch` la encuentre
 
 `/brief-batch` espera en `casos/<caso>/BATCH_N/referencias/` el archivo de referencia (aquí queda como `ref_V1_<marca>_<adID>.mp4` o `ref_E1_…`) y los IDs de Drive: están en `BATCH_N/drive_ids.json`, en `folder` y en `refs[0].id`. El análisis de video (Pegasus) lo corre `/brief-batch`, no esta skill.
+
+La tarjeta de idea ya sale con el bloque del checklist del editor al final (`assets/bloque_checklist_editor.md`): es el control que se marca antes de mover a `listo para revision`. Las tarjetas de piezas ya terminadas (`lanzar`, `revisar`) no lo llevan.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: imitacion-vo-desde-tarjeta
+expected_outcome: |
+  Lee la tarjeta madre y su hija, lista la carpeta de Drive, corre el pipeline sobre la referencia (transcripción, cortes, grillas), mira las grillas antes de escribir, decide la adaptación como propuestas (protagonista chilena, frasco Vitaly, 20 gotas en agua tibia, hierbas jengibre/trique/pimienta negra/palo negro en el orden de los insertos, oferta compras 1 llevas 2 + envío gratis + 45 días, sin escasez ni cifras), escribe el brief con las secciones del formato de la casa y las dos imágenes, lo sube como Google Doc + Google Sheet a la carpeta del batch con los links como chips, deja madre e hija en brief creativo con los 3 links, y entrega un reporte corto con los links y las decisiones que necesitan el OK de Thomas, sin asignar la tarjeta.

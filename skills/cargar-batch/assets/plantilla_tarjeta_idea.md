@@ -17,3 +17,5 @@
 **Pendientes:** brief de producción (`/brief-batch` sobre esta tarjeta) · destino · asignar.
 
 **Archivos:** {{ARCHIVOS}}
+
+{{CHECKLIST_EDITOR}}

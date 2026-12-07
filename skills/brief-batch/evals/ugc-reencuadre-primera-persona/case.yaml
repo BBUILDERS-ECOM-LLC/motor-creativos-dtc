@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ugc-reencuadre-primera-persona
+expected_outcome: |
+  Localiza el brief UGC del #229 (repo + drive_ids.json), reescribe la plantilla completa en primera persona sin ninguna segunda persona grabando (los hooks los dice la creadora, el cuerpo nombra cada cosa, pausa y nota), mantiene las notas y el cierre reencuadrado de la casa (gotas sin marca → cañerías → ojo Vitaly → pago en casa → 1+1 gratis en 24 horas), reemplaza el Doc en el mismo link, actualiza la tarjeta (nombre, concepto, alcance) y guarda la v1 de respaldo; registra la regla de que ningún UGC exige una segunda persona.
