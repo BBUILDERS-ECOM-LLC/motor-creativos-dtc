@@ -1,0 +1,26 @@
+# Formato · brief UGC con creadores reales (agencia)
+
+Plantilla oficial de la agencia (Thomas, 19-10-2026; `02_FABRICA/plantillas/PLANTILLA-BRIEF-UGC.md` en el vault). Un brief por creador; **un video con 3 hooks (A/B/C) sobre el mismo cuerpo** (confirmado por Thomas: no son 3 videos). Modelos reales: `BATCH_225` (las 3 cosas de la mañana), `BATCH_227` (mesa + ranking), `BATCH_229` (ranking en primera persona), `BATCH_232` (hombre, press de banca). Plantilla vacía: `assets/plantilla_brief_ugc.md`.
+
+## Estructura (sin secciones extra: los links van en la tarjeta de ClickUp)
+1. `# BRIEF UGC · VITALY · <CONCEPTO EN MAYÚSCULAS>` + `**CREADORA <CÓDIGO> · MUJER/HOMBRE · (edad) · 1 video · 3 hooks**`.
+2. **Descripción general del contenido** (un párrafo largo, en segunda persona a la creadora): de qué referencia es imitación y cómo se adapta; dónde y cómo se graba; tono; lo fijo (orden y frases "tal cual"); qué objetos aparecen y **sin marca visible**; qué nunca se muestra (medicamentos reales, balanza, marcas ajenas); "el guion va completo: dilo tal cual, en tu tono… si una frase no te acomoda, reemplázala por una experiencia personal u otra opción, manteniendo orden y sentido, y avísanos qué cambiaste"; carteles de edición; "el hook se entiende con el sonido apagado"; duración; entrega (9:16 1080×1920, sin editar + tomas aparte); nombre `Batch#N - <nombre> - v1 (A, B y C por hook)`; **frases sí / frases no** (primera persona y experiencia; nada de cura/elimina/diurético/enfermedades/médicos/marcas ajenas/kilos atribuidos); "la lista la revisa el equipo legal de Vitaly antes de grabar".
+3. `## VIDEO 1 · CONCEPTO: «…»`
+4. **DE QUÉ SE TRATA ESTE VIDEO**: el relato en pocas líneas, con el giro hacia el producto y el cierre.
+5. **MODELO (CÓMO SE GRABA)**: lugar, cámara fija/selfie, luz, hablando a cámara o voz en off, qué aparece y qué no, tono, ritmo, qué hace edición (pop-ups, carteles, antes/después con fotos reales), cómo se graban los 3 hooks (mismo encuadre, tres veces) y el cuerpo (una vez), pausas para carteles. **Nunca exige una segunda persona grabando** (ni familiar ni voz ajena).
+6. **TOMAS COMPLEMENTARIAS (PARA VOICE IN OFF)**: lista de 5–8 s sin hablar (manos con cada objeto, cenital, el frasco girando, el gotero en el vaso y tomándolo, fotos que manda aparte, el antes/después real si lo tiene). Si no lleva, decirlo.
+7. **SCRIPT**: VARIANTE A/B/C: `Texto en pantalla (segundo 0): **…**` + `Dicho: "…"`. Los tres hooks cubren **hinchazón en la mañana · retención de líquidos · cara hinchada** (Vitaly mujer) o sus equivalentes del avatar (hombre: guata cervecera, pechugas, cansancio).
+8. **CUERPO UNIVERSAL (GUION)**: completo, sin corchetes; acotaciones entre paréntesis; frases marcadas **Decir tal cual** para el mecanismo y el «ojo».
+
+## El cierre de producto reencuadrado (regla de Thomas 19/20-10, en este orden)
+1. La cosa/rutina se presenta como **"veinte gotitas en agua tibia de esta fórmula natural chilena"** (echándolas al vaso, **sin nombrar la marca**), "dos veces al día".
+2. **Mecanismo con la casa con cañerías** (decir tal cual): "Tu cuerpo es como una casa con cañerías: una red de tubitos muy finos saca todos los días el líquido que sobra. Cuando esa cañería va lenta, el líquido se queda donde no debe: en la cara en la mañana, en la guata, en las piernas. No es grasa, es agua que el cuerpo no alcanza a sacar. Por eso <lo que probó> no servía: ninguno destapa la cañería."
+3. **Ingredientes:** "Las gotas son cuatro hierbas concentradas, jengibre, pimienta negra y dos ingredientes endémicos de Chile, el trique y el palo negro. Las hierbas ayudan a destapar esa cañería y a eliminar el líquido que sobra, y la pimienta negra ayuda a que el cuerpo absorba las otras tres. Veinte gotas en un vaso de agua, dos veces al día." + una línea de experiencia concreta ("llevo un mes… lo primero que noté…").
+4. **«Ojo»** (decir tal cual, mostrando frasco y gotero): "Pero ojo, que las que sirven son las de la marca Vitaly. Hay muchas imitaciones en MercadoLibre, que te ofrecen pago en casa y son solo agua. Así que tengan cuidado. Y aprovechen, que ahora están con 1+1 gratis en el sitio web: compras un frasco y te llegan dos, en 24 horas. El link está abajo."
+Nada de "45 días", "marca chilena", "empresa chica".
+
+## Dispositivos que ya existen (para variar sin repetir)
+- Lista "las N cosas que hago" (el producto es una de las N) · mesa con todo lo que probé + pop-up de la cara hinchada + giro de la mamá y los jeans · **ranking con nota del 1 al 10** (cartel por nota, la creadora la dice y puede mostrarla con los dedos; el producto saca el único 10) · "no necesitas parches" (sustitución) · selfie en el auto "si te encanta comer pero odias amanecer hinchada" · hombre: "hago press de banca y los pechos no bajan" con antes/después. Dos batches pueden compartir dispositivo si cambian avatar, objetos y notas; avisarlo en las tarjetas.
+
+## Subida y tarjeta
+Solo el Doc del brief (más la referencia renombrada, transcripción y contact sheet si existen). La tarjeta madre lleva los **3 links obligatorios**, Avatar, Concepto (el cierre completo), Hooks A/B/C, Alcance (duración, entrega, nombre, objetos sin marca, legal pendiente) y Pendiente (creadora confirmada + producto despachado; revisión legal). Estado `brief creativo`, sin asignar.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cantado-acortar-a-6-min
+expected_outcome: |
+  Reconoce que el Doc es el brief de un ad cantado (#195), reescribe la letra como v2 de ≈ 930 palabras cantadas (6:00 a ~155 ppm) comprimiendo sin perder los stakes, deja escrito qué salió, actualiza ficha, decisiones, mapa verso → beat y notas del brief, reemplaza el Doc de letra y el del brief en los mismos links (nunca Docs nuevos), guarda la v1 como respaldo, actualiza nombre y descripción de la tarjeta madre e hija a ≈6:00, y reporta.

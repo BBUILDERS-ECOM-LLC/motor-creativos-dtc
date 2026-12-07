@@ -1,0 +1,20 @@
+# Formato · ad cantado (canción-narración) para storytelling largos
+
+Regla de la casa: los storytelling 3D/IA largos de Lymphoria (VSL de 5–13 min con drama personal) se regeneran **en formato canción**: toda la narración se canta (Suno), la letra va quemada palabra a palabra, no hay VO hablada. Modelos reales: `BATCH_188` (6:05, "Volví a brillar"), `BATCH_195` (8:22 → 6:00, "Volví a verme"), `BATCH_197` ("Recuperé la mía"), `BATCH_179/180` (acortados), `BATCH_176` (el primero, Persona "Ahí Estoy Yo").
+
+## Dos documentos
+1. **Letra para Suno** (Doc aparte, `letra_suno_v1.md` → `assets/plantilla_letra_suno.md`): ficha (referencia, formato, duración objetivo con `{{WORDS}}`, producto, cierre, marca) · reglas de la letra (qué se mantiene literal, nombres, unidades, compliance) · "Cómo se produce la canción (Editor → Suno)" (Custom + Persona del #176, largo y recortes, validar versos de oído, el montaje se ajusta a la canción, pronunciación, entrega `Batch#N - Canción <título> - v1.wav`) · prompt de estilo · **letra comentada** (versos con su beat entre corchetes) · **letra limpia para pegar** (con etiquetas `[Verse n]`, `[Chorus]`, `[Outro]`) · **mapa verso → beat**. Se arma con `scripts/letra_build.py` (`build(out_md, head_md, verses, mapa_md)`; `verses=[(header, suno_tag, [lines])]`; devuelve el conteo de palabras y reemplaza `{{WORDS}}`).
+2. **Brief** (`assets/plantilla_brief_cantado.md`): igual al de imitación, con estas diferencias: la ficha dice "formato canción-narración"; Documentos base abre con el Doc de letra (`{{LETRA}}`); la sección **LETRA (CANCIÓN-NARRACIÓN) + SUBTÍTULOS** reemplaza a la de VO: párrafo + tabla `Verso | Beat · timecode original | Primera y última línea | Nota`; la música "cambia con la historia" (instrumentación por tramo, sin drops); el orden de trabajo empieza por **(0) la canción primero** (validar versos de oído, OK de Thomas a la letra); la columna Estado del Sheet incluye "Fuera (no entra en la canción)".
+
+## Cómo se escribe una letra que sí es canción
+- Versos de 4–8 líneas cortas (≈ 9–14 sílabas), **rima en pares AABB** (consonante o asonante), acento parejo; nada de líneas de 25 palabras con diálogos enteros.
+- **Coro de 4 líneas con gancho, UNA sola vez, al final** (regla de Thomas 08-11-2026: nada de coro 1 / coro 2 en medio de la historia; el coro cierra el ad antes de la pantalla final). El gancho es la tesis del ad ("No era grasa: era lodo que el copete dejó / no se quema, se drena…").
+- Primera persona, chileno, tuteo; los diálogos se condensan a una o dos frases cantables con un cambio leve de tono.
+- **Los stakes del original se mantienen literales** (los que duelen: años, hijos, "de la mitad de mi edad", la toalla, el retrovisor, "te ves como el de antes"); se listan en la ficha para que se vea que no se perdieron.
+- Producto: "Vitáli" una vez (outro) o dos (verso de producto + outro) como el original nombra a Lymphoria; las 4 hierbas con sus funciones; "veinte gotas en agua tibia, mañana y noche"; compras 1 llevas 2 + envío gratis + 45 días; sin escasez.
+- **Largo:** a talk-sing ~155 palabras cantadas por minuto (las etiquetas `[Verse]` no cuentan). 6:00 ≈ 930 palabras; 7:30 ≈ 1.150; 8:20 ≈ 1.300. La primera versión suele salir larga: cuenta las palabras con `letra_build.py` y recorta antes de subir. Thomas fija el largo ("a solo 6 minutos" = reescribir comprimiendo, no amputar beats; decir qué salió).
+- Deja siempre una lista corta de recortes en orden (a), (b), (c)… "si Suno se pasa", que nunca toquen los stakes.
+- Prompt de estilo: voz, edad, talk-sing, instrumentación, tempo, "Latin American Spanish (Chilean, no voseo)", "no rap, no autotune, no mariachi/ranchera", "consistent volume".
+
+## Spec por tiempo
+Para 300–500 tomas se usa `beats_by_time` + `bottle_ranges` + `ritual_ranges` + `extra_ranges` + `storyboard_times` + `grid_times` (segundos) en `spec.json`; `build_batch.py` convierte los rangos en índices. Con la canción más corta que el original, el brief dice qué beats se comprimen o salen, y que las tomas que no entran se marcan "Fuera" (no se regeneran).

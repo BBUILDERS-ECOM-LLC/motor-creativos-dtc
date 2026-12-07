@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: estaticas-listas-en-ensayo
+expected_outcome: |
+  Mira las dos imágenes, busca el próximo número libre leyendo ClickUp y Meta (queda por encima del máximo de los dos), propone un batch por estática (plantillas distintas: Paint para Vitaly, la de advertencia para Vitaly Hombre), escribe carga.json, corre preparar.py, subir.py --dry-run y tarjeta.py --ensayo con CB_CASO_DIR, y muestra el nombre y la tarjeta de cada batch con destino a PDP y CTA, el nombre exacto del ad, el nombre del conjunto y 2 textos + 2 títulos. Asigna solo porque el usuario nombró a la persona. No crea nada en ClickUp ni en Drive y dice que el número no queda reservado.

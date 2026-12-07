@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: referencia-ya-cargada
+expected_outcome: |
+  Lee el link de TrendTrack por su API pública, obtiene el ad ID de la referencia y busca en ClickUp antes de crear nada. Encuentra que esa referencia ya es el BATCH #278 (la tarjeta nombra ese ad ID) y lo dice con el link a la tarjeta, sin crear un batch duplicado ni una carpeta nueva. Ofrece qué hacer a partir de ahí (una versión nueva sobre esa tarjeta, o un batch nuevo si el usuario lo confirma).

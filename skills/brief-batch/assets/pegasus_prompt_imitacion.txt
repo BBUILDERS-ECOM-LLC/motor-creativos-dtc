@@ -1,0 +1,8 @@
+You are analyzing a direct-response video ad for a liquid herbal supplement (dropper bottle). I will imitate this ad shot by shot with my own brand, so I need an exact, literal description. Answer in English with these six numbered sections:
+
+1. TRANSCRIPT: the spoken voice-over verbatim, in full, as one paragraph (write "not stated" if there is no speech).
+2. ON-SCREEN TEXT: every caption/subtitle/title as it appears, one per line, in order.
+3. PRODUCT SHOTS: a markdown table with one row per shot where the product (bottle, dropper, box, capsules, phone screen with the product) is visible: Start-End (s) | Shot Type | What is in Frame (describe the bottle, label, who holds it, dropper in mouth or in a glass) | Camera Movement | Background & Surface | Lighting | Text Overlay | Voice-over Line. Be literal; do not merge shots; do not assume the bottle stays on screen if it is not visible.
+4. SCENE BREAKDOWN: a markdown table Start-End (s) | Visual Description | Narrative Role (Hook / Problem / Agitation / Mechanism / Product Reveal / Proof / Offer / CTA), using the real visual changes as boundaries.
+5. STRUCTURE: Hook, Problem, Agitation, Mechanism, Product Reveal, Proof, Offer, CTA in one line each, plus who narrates and what authority they claim, plus the exact offer, price, guarantee and urgency wording.
+6. VISUAL STYLE: live action or animation (and which style: Pixar-like 3D, photoreal AI, cartoon), characters (sex, age, ethnicity, clothes, how they change through the ad), color palette, pacing, music mood, any doctor/presenter avatar, herbs or plants shown, anatomy inserts.

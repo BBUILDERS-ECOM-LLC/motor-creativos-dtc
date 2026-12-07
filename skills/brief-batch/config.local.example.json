@@ -1,0 +1,22 @@
+{
+  "_comment": "Copia a config.local.json (gitignored). Rutas con ~ se expanden. Sin llaves: solo rutas e IDs.",
+  "repo_root": "~/Documents/CLAUDE/motor-creativos-dtc",
+  "caso": "casos/vitaly-linfatico",
+  "service_account_json": "~/.config/sheets-mcp/service-account.json",
+  "secrets_env": "~/research_secrets.env",
+  "scratch_dir": "~/.cache/brief-batch",
+  "whisper_model": "large-v3",
+  "marca": "Vitaly",
+  "reglas": "references/reglas-vitaly.md",
+  "competidor_default": "lymphoria",
+  "clickup": {
+    "workspace_id": "9011889418",
+    "list_id": "901112908802",
+    "status_brief": "brief creativo"
+  },
+  "drive": {
+    "creativos_folder_id": "1A9ZpF5oHE_Vn1FwW7yNrz4rJZZn6tD8_",
+    "packshot_file_id": "1nUiuolzySuyJoMKmoaJtnt06RuBCdDea",
+    "packshot_name": "PACKSHOT-OFICIAL_vitaly-50ML.png"
+  }
+}
